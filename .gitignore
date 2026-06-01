@@ -1,0 +1,27 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# data lake — 절대 커밋 금지 (키 유출·리포 폭증 방지)
+raw/
+_probe/raw/
+_smoke/
+db/*.sqlite
+db/*.sqlite-*
+parquet/
+logs/
+*.log
+.dart-mirror.lock
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.pytest_cache/
+
+# 개발 흔적 (배포 제외 — 내 환경 실측·진행 메모. docs/ 설계문서는 유지)
+.claude/
+SMOKE_RESULT.md
+_probe/
